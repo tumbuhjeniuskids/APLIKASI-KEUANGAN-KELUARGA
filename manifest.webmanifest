@@ -1,0 +1,58 @@
+{
+  "name": "Keuangan Keluarga · Tumbuh Jenius Kids",
+  "short_name": "Keuangan Keluarga",
+  "description": "Catat keuangan keluarga, bagi ke dalam amplop, lunasi utang, dan siapkan dana pendidikan anak. Semua data tersimpan di perangkat Anda.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "/keuangan-keluarga/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#FFF9F0",
+  "theme_color": "#29A8B8",
+  "categories": ["finance", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Catat pengeluaran",
+      "short_name": "Catat",
+      "description": "Langsung catat transaksi baru",
+      "url": "./index.html?aksi=catat",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Lihat amplop",
+      "short_name": "Amplop",
+      "description": "Cek sisa jatah tiap pos",
+      "url": "./index.html?aksi=amplop",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
